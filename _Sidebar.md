@@ -1,3 +1,3 @@
 - [Home](Home)
-- [Proyecto Presupuesto Familiar](Proyecto Presupuesto Familiar)
+- [Proyecto Presupuesto Familiar](About)
 - [Contact](Contact)
