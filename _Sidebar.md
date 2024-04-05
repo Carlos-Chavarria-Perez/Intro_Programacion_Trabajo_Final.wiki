@@ -1,3 +1,4 @@
-### Proyecto Introdución a la Programación
+### Proyecto Introducción a la Programacion
 
-## Información
+##[Información](Información)
+##[Diagrama de Clases](Diagrama-de-Clases)
