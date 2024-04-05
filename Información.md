@@ -1,4 +1,4 @@
-##Integrantes
+## Integrantes
 
 - Carlos Chavarría Perez
 - Rafael Aguero
