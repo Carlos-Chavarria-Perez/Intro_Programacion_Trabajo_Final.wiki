@@ -1,5 +1,5 @@
 ### Proyecto Introducción a la Programacion
 
-[Información](Información)
-
-[Diagrama de Clases](Diagrama-de-Clases)
+## [Obejetivo Proyecto](Objetivo-Proyecto)
+## [Información Integrantes](Información)
+## [Diagrama de Clases](Diagrama-de-Clases)
