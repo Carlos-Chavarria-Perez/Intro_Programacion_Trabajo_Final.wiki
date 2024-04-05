@@ -1,5 +1,5 @@
 ## Integrantes
 
-Carlos Chavarria Perez
-Rafael Aguero
-Joel Aguero
+- Carlos Chavarría Perez
+- Rafael Aguero
+- Joel Aguero
